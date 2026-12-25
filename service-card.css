@@ -1,0 +1,9 @@
+.catalog,.education-section{padding-block:clamp(2.4rem,4.2vw,4.5rem)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:1.4rem}
+.service-card{display:grid;grid-template-columns:1fr auto;align-content:space-between;gap:1.7rem 1rem;border:var(--line);border-radius:var(--radius);background:var(--card);padding:clamp(1.25rem,2.15vw,2.2rem);box-shadow:var(--shadow);color:var(--primary)}
+.service-card__symbol{font-size:2.45rem}
+.service-card__arrow{font-size:1.15rem}
+.service-card__title{grid-column:1/-1;color:var(--ink);font-size:clamp(1.28rem,1.65vw,1.68rem);line-height:1.2;letter-spacing:-.03em;font-weight:bold}
+.service-card:hover{border-color:currentColor;background:var(--paper)}
+.service-card:hover .service-card__title{color:inherit}
+@media(min-width:76rem){.grid{grid-template-columns:repeat(3,1fr)}}

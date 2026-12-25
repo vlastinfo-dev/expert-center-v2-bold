@@ -1,0 +1,20 @@
+.theme--bold{--bg:white;--paper:white;--ink:#090909;--primary:black;--accent:#e0ff00;--mark:var(--accent);--on:black;--hover:white;--border:black;--radius:0px;--card:white;--tint:var(--accent);--line:3px solid black;--shadow:6px 6px black;--weight:900;font-family:Arial,sans-serif}
+.theme--bold .nav__link[aria-current]:after{background:var(--accent);height:8px;bottom:2px}
+.theme--bold .hero__photo{filter:grayscale(1)}
+.theme--bold .hero__slide:before{background:linear-gradient(100deg,#000 5%,#000b 58%,transparent 80%)}
+.theme--bold .hero__content{container-type:inline-size}
+.theme--bold .hero__word{white-space:nowrap}
+.theme--bold .hero__title{font-size:min(8.2cqi,8rem);letter-spacing:-.028em;color:var(--accent);overflow-wrap:normal;word-break:normal;hyphens:none;min-width:min-content}
+.theme--bold .hero__slide--long .hero__title{font-size:min(3.8vw,4rem,4.4cqi);hyphens:none}
+.theme--bold .hero__button,.theme--bold .hero__cta{border-radius:0;border:var(--line);box-shadow:4px 4px var(--accent);color:black;background:white}
+.theme--bold .hero__cta,.theme--bold .hero__button:hover,.theme--bold .service-card:hover{background:var(--accent)}
+.theme--bold .hero__cta{box-shadow:5px 5px white;text-transform:uppercase}
+.theme--bold .hero__cta:hover{background:white}
+.theme--bold .heading,.theme--bold .service-card__title{text-transform:uppercase;letter-spacing:-.05em;hyphens:none}
+.theme--bold .service-card:nth-child(3n+2){background:black;color:var(--accent);--ink:white}
+.theme--bold .hero[data-running=true] .hero__title{animation:shift 3s alternate infinite ease-in-out}
+@keyframes shift{to{transform:translateX(2%)}}
+@media(prefers-reduced-motion:reduce){.theme--bold .hero[data-running] .hero__title{animation:none}}
+@media(max-width:58rem){.theme--bold .hero__slide--long .hero__title{font-size:5cqi}}
+@media(max-width:40rem){.theme--bold .hero__title{font-size:10vw}.theme--bold .hero__slide:before{background:linear-gradient(0deg,#000 38%,#000b 64%,#0003)}}
+@media(min-width:60rem){.theme--bold .catalog .grid{grid-template-columns:1.2fr 1fr 1fr}.theme--bold .catalog .service-card:nth-child(3n+2){transform:translateY(1rem)}}
